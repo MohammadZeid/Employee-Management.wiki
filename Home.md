@@ -1,5 +1,4 @@
 ## Employee Management App
----
 
 ### Overview
 This Employee Management App is a single-page application I built with Angular to handle basic employee information. It lets users view, add, edit, and delete employees easily. The project highlights several key frontend skills, such as component-based structure, data persistence, form validation, and a straightforward user interface.
@@ -35,7 +34,7 @@ To get the app running locally:
 
 1. Clone the repository:
    ```bash
-   git clone [your-repo-url]
+   git clone https://github.com/MohammadZeid/Employee-Management.git
    cd employee-management-app
    ```
 2. Install dependencies:
@@ -47,8 +46,3 @@ To get the app running locally:
    ng serve
    ```
 4. Open your browser and go to `http://localhost:4200`.
-
-### Future Plans
-Some additional features I might add in the future include animations, a draggable popup for better UX, and further UI enhancements.
-
----
