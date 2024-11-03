@@ -34,7 +34,7 @@ To get the app running locally:
 
 1. Clone the repository:
    ```bash
-   git clone [your-repo-url]
+   git clone https://github.com/MohammadZeid/Employee-Management.git
    cd employee-management-app
    ```
 2. Install dependencies:
